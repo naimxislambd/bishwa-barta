@@ -2,14 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://example.com/</loc></url>
   <url><loc>https://example.com/sob-khobor.html</loc></url>
+  <url><loc>https://example.com/news/1cb9cc327e84.html</loc></url>
+  <url><loc>https://example.com/news/fff0e1e1f3d4.html</loc></url>
+  <url><loc>https://example.com/news/ad709414ffc1.html</loc></url>
+  <url><loc>https://example.com/news/eb5cf816a588.html</loc></url>
+  <url><loc>https://example.com/news/e58c8066ccbf.html</loc></url>
+  <url><loc>https://example.com/news/7b39b0627591.html</loc></url>
+  <url><loc>https://example.com/news/fb7c4e2a31d4.html</loc></url>
+  <url><loc>https://example.com/news/53618e46a81a.html</loc></url>
+  <url><loc>https://example.com/news/5e1e11946778.html</loc></url>
+  <url><loc>https://example.com/news/a5c031cf6be4.html</loc></url>
+  <url><loc>https://example.com/news/6d8b630d564f.html</loc></url>
+  <url><loc>https://example.com/news/7c29fb74e352.html</loc></url>
+  <url><loc>https://example.com/news/dfca7942c224.html</loc></url>
+  <url><loc>https://example.com/news/5f183d737f09.html</loc></url>
+  <url><loc>https://example.com/news/006cb5b78bb3.html</loc></url>
+  <url><loc>https://example.com/news/4576da2f646b.html</loc></url>
+  <url><loc>https://example.com/news/cc6308636937.html</loc></url>
+  <url><loc>https://example.com/news/b9e16c79fb6b.html</loc></url>
+  <url><loc>https://example.com/news/e8aea86c01f5.html</loc></url>
+  <url><loc>https://example.com/news/ae1754da59eb.html</loc></url>
+  <url><loc>https://example.com/news/da5139f1c462.html</loc></url>
+  <url><loc>https://example.com/news/240fee6b941b.html</loc></url>
   <url><loc>https://example.com/news/927335f1e462.html</loc></url>
   <url><loc>https://example.com/news/20fe7795447a.html</loc></url>
+  <url><loc>https://example.com/news/2fb3f19032f8.html</loc></url>
   <url><loc>https://example.com/news/d2da5e1aa6aa.html</loc></url>
   <url><loc>https://example.com/news/b6538321f412.html</loc></url>
   <url><loc>https://example.com/news/b36b113074d4.html</loc></url>
+  <url><loc>https://example.com/news/e4a38ec69141.html</loc></url>
   <url><loc>https://example.com/news/72d1d5e0c00b.html</loc></url>
   <url><loc>https://example.com/news/d04dec4023f7.html</loc></url>
   <url><loc>https://example.com/news/9dbda6786f54.html</loc></url>
+  <url><loc>https://example.com/news/7626673b3929.html</loc></url>
   <url><loc>https://example.com/news/133641bbd286.html</loc></url>
   <url><loc>https://example.com/news/98c60f780394.html</loc></url>
   <url><loc>https://example.com/news/70022e1c3e50.html</loc></url>
@@ -31,6 +56,7 @@
   <url><loc>https://example.com/news/115447d15159.html</loc></url>
   <url><loc>https://example.com/news/d1d89918836e.html</loc></url>
   <url><loc>https://example.com/news/85c33ef783f2.html</loc></url>
+  <url><loc>https://example.com/news/7928d929e028.html</loc></url>
   <url><loc>https://example.com/news/286c6567653d.html</loc></url>
   <url><loc>https://example.com/news/3803ee9d18ea.html</loc></url>
   <url><loc>https://example.com/news/a5e94195c2ce.html</loc></url>
@@ -76,30 +102,4 @@
   <url><loc>https://example.com/news/431ca45516e5.html</loc></url>
   <url><loc>https://example.com/news/c2bfe688d03b.html</loc></url>
   <url><loc>https://example.com/news/463338083371.html</loc></url>
-  <url><loc>https://example.com/news/bfa898032ea9.html</loc></url>
-  <url><loc>https://example.com/news/4fb60678f9e0.html</loc></url>
-  <url><loc>https://example.com/news/8366c106b7ce.html</loc></url>
-  <url><loc>https://example.com/news/a3010186bf28.html</loc></url>
-  <url><loc>https://example.com/news/8ca3d28c87bc.html</loc></url>
-  <url><loc>https://example.com/news/704ead9ac0e7.html</loc></url>
-  <url><loc>https://example.com/news/26d0d853a753.html</loc></url>
-  <url><loc>https://example.com/news/cf298f6d382e.html</loc></url>
-  <url><loc>https://example.com/news/5013beb45153.html</loc></url>
-  <url><loc>https://example.com/news/94a9a1e7d2a7.html</loc></url>
-  <url><loc>https://example.com/news/34d47863d7bf.html</loc></url>
-  <url><loc>https://example.com/news/3af77e6dbf0c.html</loc></url>
-  <url><loc>https://example.com/news/1b5f94a6265e.html</loc></url>
-  <url><loc>https://example.com/news/aa9d578e4ed4.html</loc></url>
-  <url><loc>https://example.com/news/bb2cf2bb7c90.html</loc></url>
-  <url><loc>https://example.com/news/754f9d58154b.html</loc></url>
-  <url><loc>https://example.com/news/abd8ffe67b9d.html</loc></url>
-  <url><loc>https://example.com/news/1a7c221d8749.html</loc></url>
-  <url><loc>https://example.com/news/501558cc99aa.html</loc></url>
-  <url><loc>https://example.com/news/9cbdd7a64cd8.html</loc></url>
-  <url><loc>https://example.com/news/8c770ab4b617.html</loc></url>
-  <url><loc>https://example.com/news/3951e35f8f3d.html</loc></url>
-  <url><loc>https://example.com/news/da5808b5097d.html</loc></url>
-  <url><loc>https://example.com/news/2a77f0108dcc.html</loc></url>
-  <url><loc>https://example.com/news/a1bfd17f24d9.html</loc></url>
-  <url><loc>https://example.com/news/8bf7464d261c.html</loc></url>
 </urlset>
