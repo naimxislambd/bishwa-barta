@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://example.com/</loc></url>
   <url><loc>https://example.com/sob-khobor.html</loc></url>
+  <url><loc>https://example.com/news/a012b27c2692.html</loc></url>
   <url><loc>https://example.com/news/1cbaa95f4aff.html</loc></url>
   <url><loc>https://example.com/news/52b2aeaedaf0.html</loc></url>
   <url><loc>https://example.com/news/4b2729fd0c1a.html</loc></url>
@@ -101,5 +102,4 @@
   <url><loc>https://example.com/news/f0d0979fa92f.html</loc></url>
   <url><loc>https://example.com/news/0344c508fa1c.html</loc></url>
   <url><loc>https://example.com/news/ae34cfc0552c.html</loc></url>
-  <url><loc>https://example.com/news/739bcfbe6d2f.html</loc></url>
 </urlset>
