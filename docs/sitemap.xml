@@ -2,6 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://example.com/</loc></url>
   <url><loc>https://example.com/sob-khobor.html</loc></url>
+  <url><loc>https://example.com/news/647a6f53805e.html</loc></url>
+  <url><loc>https://example.com/news/45955c311a34.html</loc></url>
+  <url><loc>https://example.com/news/4e7bdf37e648.html</loc></url>
+  <url><loc>https://example.com/news/bc88b570975d.html</loc></url>
+  <url><loc>https://example.com/news/1268d930dac2.html</loc></url>
   <url><loc>https://example.com/news/ab79341650d3.html</loc></url>
   <url><loc>https://example.com/news/529ceff52348.html</loc></url>
   <url><loc>https://example.com/news/4ee4ce31b647.html</loc></url>
@@ -97,9 +102,4 @@
   <url><loc>https://example.com/news/fefe013199ed.html</loc></url>
   <url><loc>https://example.com/news/713f0d27178f.html</loc></url>
   <url><loc>https://example.com/news/0beb2734bfc4.html</loc></url>
-  <url><loc>https://example.com/news/95fcf2575e53.html</loc></url>
-  <url><loc>https://example.com/news/937c29f417e8.html</loc></url>
-  <url><loc>https://example.com/news/d0be9f610d33.html</loc></url>
-  <url><loc>https://example.com/news/eeb0cdceab7c.html</loc></url>
-  <url><loc>https://example.com/news/af2dc6529fba.html</loc></url>
 </urlset>
